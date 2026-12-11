@@ -41,7 +41,16 @@ Add `--frames DIR --frame-step 2` to write every second frame as a PNG sequence 
 Branch from `main`, keep each PR to one concern, make sure CI passes, and fill in the PR template.
 
 ## License of your contribution
-RAVE LIVE is free software under the [GNU GPL v3.0](LICENSE). By opening a pull request you agree that your contribution is licensed under GPL-3.0 too, and you keep your own copyright on it.
+RAVE LIVE is free software under the [GNU GPL v3.0](LICENSE). By opening a pull request you agree to two things:
+
+1. Your contribution is licensed under GPL-3.0, the same terms everyone gets.
+2. The maintainer (Jed Brown) may also offer RAVE LIVE, including your contribution, under other terms, such as a paid App Store version.
+
+You keep the copyright in what you wrote. Nothing is signed over.
+
+Why the second point: Apple's App Store terms don't fit the GPL, so without it your change could never ship in the App Store build, and every past contributor would have to be found and asked first.
+
+How to agree: add a sign-off line to each commit with `git commit -s`, which says you wrote the change or have the right to submit it, as in the [Developer Certificate of Origin](https://developercertificate.org), and that you agree to the two points above.
 
 If you want something changed, send it here instead of starting a separate copy. Forks are allowed, but under the GPL a fork has to stay GPL-3.0, keep the original copyright and credit, publish its full source and say what it changed. It also needs its own name and icon, because the RAVE LIVE name and icon are not covered by the license.
 
