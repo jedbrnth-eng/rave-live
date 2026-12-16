@@ -1,8 +1,4 @@
-<p align="center">
-  <img src="Resources/AppIcon/master_1024.png" alt="RAVE LIVE app icon" width="128">
-</p>
-
-<h1 align="center">RAVE LIVE</h1>
+<h1 align="center"><img src="docs/banner-2x.png" width="100%" alt="RAVE LIVE: the app icon over a real Stage-mode frame, a pink LED wall with beams and lasers between truss towers. A festival light show for your music. macOS 12+, Swift and Metal."></h1>
 
 <p align="center">
   <b>A festival light show that plays along with whatever your Mac is playing.</b><br>
